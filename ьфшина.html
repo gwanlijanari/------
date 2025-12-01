@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body{
+        flex-direction: column;
+        display: flex;
+        margin: 0%;
+      }
+      .sky{
+        height: 10vh;
+        flex-grow: 1;
+        background-color: aquamarine;
+      }
+      .trava{padding: 10%;
+
+        width: 100wv;
+        background-color: green;
+      }
+      .car {
+
+        position: relative;
+        width: 300px;
+        height: 150px;
+        animation-name: drive;
+        animation-duration: 5s;
+        animation-fill-mode: both;
+        /* border: 1px black solid; */
+      }
+    
+      .kuzov{
+        position: fixed;
+        height: 30px;
+        width: 100px;
+        background-color: red;
+      }
+      .wheel{width: 30px;height: 30px;
+        border-radius: 50%;
+        position: absolute;
+        bottom: -15px;
+        background-color: gray;
+      }
+      .wheel-1{
+        left: 10px;
+      }
+      .wheel-2{
+        right: 10px;
+      }
+      @keyframes drive {
+        from{
+
+            left: -200px;
+        }
+        to{
+            left:  calc(100% - 50px);
+        }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sky"></div>
+    <div class="trava"><div class="car">
+      <div class="kuzov">
+        <div class="wheel wheel-1"></div>
+        <div class="wheel wheel-2"></div>
+      </div>
+    </div></div>
+    
+  </body>
+</html>
